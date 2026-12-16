@@ -69,11 +69,15 @@ div.section{
     flex-direction: column;
     justify-content: center;
     align-items:center ;
-    transition: all .7s;
+    /*transition: all .7s;*/
+    animation-name: move2;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease;
 }
-div.section:hover{
+/*div.section:hover{
     transform: translateY(-20px);
-}
+}*/
 
 div.section:first-of-type{
     background-color: rgb(159, 247, 217);
@@ -86,4 +90,18 @@ div.section:nth-of-type(2){
 div.section:last-of-type{
     background-color:rgb(250, 203, 146);
       box-shadow: 5px 5px 4px 4px rgb(226, 129, 9);
+}
+
+
+@keyframes move2{
+    0%{
+        transform: translateY(0px);
+
+    }
+    50%{
+         transform: translateY(10px);
+    }
+  100%{
+         transform: translateY(-10px);
+    }
 }

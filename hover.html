@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style type="text/css">
+       div{
+        width:100px;
+        height:100px;
+        border-radius:50%;
+        border:1px solid black;
+        display:flex;
+        justify-content: center;
+        align-items: center;
+        margin-bottom:8px;
+        transition-property: all ;
+        transition-duration: 2s;
+       
+       }
+       div:first-of-type{
+         transition-timing-function: ease;
+         background-color: aqua;
+       }
+
+         div:nth-of-type(2){
+         transition-timing-function: ease-in;
+         background-color: bisque;
+       }
+            div:nth-of-type(3){
+         transition-timing-function: ease-out;
+         background-color: blueviolet;
+       }
+        div:last-of-type{
+         transition-timing-function: ease-in-out;
+         background-color: brown;
+       }
+      div:hover{
+        transform: translateX(1500px);
+        
+      }
+
+    </style>
+</head>
+<body>
+    <div>ease.</div>
+    <div>ease-in.</div>
+    <div>ease-out!</div>
+    <div>ease-in-out!</div>
+</body>
+</html>
